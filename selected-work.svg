@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="226" viewBox="0 0 840 226" role="img" aria-labelledby="title">
+  <title id="title">Selected work — network security and systems engineering</title>
+  <style>
+    svg {
+      --panel: #121d1b;
+      --bar: #182924;
+      --edge: #374f46;
+      --title: #edf7f1;
+      --body: #bdd1c7;
+      --accent: #87f4ba;
+    }
+    @media (prefers-color-scheme: light) {
+      svg {
+        --panel: #f2f7f4;
+        --bar: #e1f0ea;
+        --edge: #9ab9ad;
+        --title: #112b22;
+        --body: #36544a;
+        --accent: #08664a;
+      }
+    }
+    .panel { fill: var(--panel); stroke: var(--edge); }
+    .bar { fill: var(--bar); }
+    .rule { stroke: var(--edge); }
+    .icon { fill: none; stroke: var(--accent); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.4; }
+    .context, .title, .label { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .context { fill: var(--body); }
+    .title { fill: var(--title); font-weight: 700; }
+    .label { fill: var(--accent); font-weight: 600; }
+    .body { fill: var(--body); font-family: system-ui, sans-serif; }
+  </style>
+  <g transform="translate(0 0)">
+    <rect class="panel" x=".5" y=".5" width="411" height="225" rx="10"/>
+    <path class="bar" d="M1 36V10a9 9 0 0 1 9-9h392a9 9 0 0 1 9 9v26Z"/>
+    <path class="rule" d="M1 36h410"/>
+    <path class="icon" d="m17 14 4 4-4 4m7 0h6"/>
+    <text class="context" x="39" y="23" font-size="13">Network Security / SunExpress</text>
+    <text class="title" x="18" y="74" font-size="21">LTE migration to FortiGate</text>
+    <text class="label" x="18" y="105" font-size="13">Contribution</text>
+    <text class="body" x="18" y="126" font-size="15">Moved routing, NAT/PAT, ACLs and VPN</text>
+    <text class="body" x="18" y="147" font-size="15">configuration from Cisco LTE to FortiGate.</text>
+    <text class="label" x="18" y="168" font-size="13">Verification</text>
+    <text class="body" x="18" y="189" font-size="15">Confirmed carrier registration and IP assignment,</text>
+    <text class="body" x="18" y="210" font-size="15">IPsec tunnel recovery, and traffic flow.</text>
+  </g>
+  <g transform="translate(428 0)">
+    <rect class="panel" x=".5" y=".5" width="411" height="225" rx="10"/>
+    <path class="bar" d="M1 36V10a9 9 0 0 1 9-9h392a9 9 0 0 1 9 9v26Z"/>
+    <path class="rule" d="M1 36h410"/>
+    <path class="icon" d="m17 14 4 4-4 4m7 0h6"/>
+    <text class="context" x="39" y="23" font-size="13">Systems Engineering / Personal project</text>
+    <text class="title" x="18" y="74" font-size="21">Private deployment access</text>
+    <text class="label" x="18" y="105" font-size="13">Contribution</text>
+    <text class="body" x="18" y="126" font-size="15">Ran Dockerized Socket.IO behind Nginx. Moved</text>
+    <text class="body" x="18" y="147" font-size="15">SSH and GitHub Actions deployment to Tailscale.</text>
+    <text class="label" x="18" y="168" font-size="13">Verification</text>
+    <text class="body" x="18" y="189" font-size="15">Confirmed public SSH was unreachable while</text>
+    <text class="body" x="18" y="210" font-size="15">deployments, /healthz and chat still worked.</text>
+  </g>
+</svg>
