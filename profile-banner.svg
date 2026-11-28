@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="258" viewBox="0 0 840 258" role="img" aria-labelledby="title description">
+  <title id="title">Ahmet Faruk Tekeli — Computer Engineer | Network &amp; Security</title>
+  <desc id="description">A terminal banner with Switch, Router, Firewall and WAN on one horizontal network path.</desc>
+  <defs>
+    <linearGradient id="panel"><stop stop-color="#0d1818"/><stop offset="1" stop-color="#18352c"/></linearGradient>
+    <linearGradient id="beam"><stop stop-color="#87f4ba" stop-opacity="0"/><stop offset=".5" stop-color="#87f4ba" stop-opacity=".13"/><stop offset="1" stop-color="#87f4ba" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#8ee8be" stroke-opacity=".12"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="838" height="256" rx="11"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .beam, .signal { opacity: 0; }
+    .node { fill: #152522; stroke: #4b6a60; }
+    .firewall { fill: #1a352b; stroke: #65ab8c; }
+    @media (prefers-reduced-motion: no-preference) {
+      .beam { animation: scan 1050ms ease-out; }
+      .cursor { animation: cursor 800ms step-end 3; }
+      .signal { animation: signal 1740ms linear 440ms; }
+      .node { animation: node 560ms ease-out 320ms; }
+      .router { animation-delay: 900ms; }
+      .firewall { animation-delay: 1480ms; }
+      .wan { animation-delay: 2060ms; }
+    }
+    @keyframes scan {
+      0% { transform: translateX(-210px); opacity: 0; }
+      24%, 68% { opacity: 1; }
+      100% { transform: translateX(905px); opacity: 0; }
+    }
+    @keyframes cursor { 50% { opacity: 0; } }
+    @keyframes signal {
+      0% { transform: translateX(0); opacity: 0; }
+      12%, 91% { opacity: 1; }
+      100% { transform: translateX(234px); opacity: 0; }
+    }
+    @keyframes node { 28% { fill: #204437; stroke: #87f4ba; filter: drop-shadow(0 0 5px #87f4ba70); } }
+  </style>
+  <g clip-path="url(#frame)">
+    <path fill="url(#panel)" d="M0 0h840v258H0z"/>
+    <path fill="url(#grid)" d="M445 41h395v217H445z"/>
+    <path class="beam" fill="url(#beam)" d="M0 41h170l-36 217H0z"/>
+    <path fill="#142221" d="M0 0h840v41H0z"/>
+    <path d="M0 41h840" stroke="#304940"/>
+    <path d="m25 16 5 5-5 5m8 0h7" fill="none" stroke="#87f4ba" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="49" y="26" font-size="15" fill="#bfd4cb">bash</text>
+    <text x="33" y="91" font-size="19" fill="#87f4ba">aftekeli@github:~$ whoami</text>
+    <rect class="cursor" x="316" y="76" width="8" height="17" fill="#87f4ba"/>
+    <text x="32" y="141" font-size="38" font-weight="700" letter-spacing="-1.8" fill="#edf7f1">Ahmet Faruk Tekeli</text>
+    <text x="33" y="177" font-size="20" fill="#cbdfd5">Computer Engineer <tspan fill="#87f4ba">|</tspan> Network &amp; Security</text>
+    <text x="33" y="216" font-size="16" fill="#b1c6bd">Routing &amp; Switching · Firewalls · IPsec VPN</text>
+    <path d="M520 141h234" stroke="#70978a"/>
+    <path class="signal" d="M501 141h19" stroke="#87f4ba" stroke-width="3" stroke-linecap="round"/>
+    <g text-anchor="middle" font-size="15" fill="#c0d5cc">
+      <rect class="node" x="499" y="120" width="42" height="42" rx="8"/>
+      <rect class="node router" x="577" y="120" width="42" height="42" rx="8"/>
+      <rect class="node firewall" x="655" y="120" width="42" height="42" rx="8"/>
+      <rect class="node wan" x="733" y="120" width="42" height="42" rx="8"/>
+      <g fill="none" stroke="#c0d5cc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M514 132h12v5h-12zm6 5v5m-8 4v-4h16v4m-19 0h6v4h-6zm16 0h6v4h-6z"/>
+        <path d="M590 139h16a3 3 0 0 1 3 3v5h-22v-5a3 3 0 0 1 3-3zm0 4h1m4 0h1m-5-9a10 10 0 0 1 14 0m-11 2a6 6 0 0 1 8 0"/>
+        <path stroke="#87f4ba" d="M676 131c3 3 6 4 9 4v6c0 5-4 8-9 10-5-2-9-5-9-10v-6c3 0 6-1 9-4zm-4 10 3 3 5-6"/>
+        <path d="M748 148h13a4 4 0 0 0 0-8h-2a7 7 0 0 0-13-1 5 5 0 0 0 2 9z"/>
+      </g>
+      <text x="520" y="184">Switch</text><text x="598" y="184">Router</text>
+      <text x="676" y="184" fill="#87f4ba">Firewall</text><text x="754" y="184">WAN</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="838" height="256" rx="11" fill="none" stroke="#374f46"/>
+</svg>
