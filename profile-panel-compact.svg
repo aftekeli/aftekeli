@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="587" viewBox="0 0 460 587">
+  <title>Ahmet Faruk Tekeli — Computer Engineer, Network &amp; Security</title>
+  <style>
+    svg { --surface: #14201e; --line: #3d504a; --primary: #f2f7f4; --text: #c2d0c9; --accent: #8edab6; }
+    @media (prefers-color-scheme: light) {
+      svg { --surface: #f4f8f6; --line: #a9bfb5; --primary: #172f28; --text: #38584c; --accent: #0b664b; }
+    }
+    .surface { fill: var(--surface); stroke: var(--line); }
+    .rule { stroke: var(--line); }
+    .lead { fill: var(--primary); font: 700 27px system-ui, sans-serif; letter-spacing: -.55px; }
+    .body { fill: var(--text); font: 20px system-ui, sans-serif; }
+    .meta { fill: var(--accent); font: 600 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .section-title { fill: var(--primary); font: 600 18px system-ui, sans-serif; }
+    .category { fill: var(--accent); font: 600 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+  </style>
+  <style>
+    .hero-title { fill: var(--primary); font: 700 38px system-ui, sans-serif; letter-spacing: -1.3px; }
+    .hero-role { fill: var(--text); font: 22px system-ui, sans-serif; }
+    .cursor { fill: var(--accent); }
+    .signal { opacity: 0; stroke: var(--accent); }
+    .labels, .accent { fill: var(--text); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .accent { fill: var(--accent); }
+    .devices { stroke: var(--text); }
+    .firewall-icon { stroke: var(--accent); }
+    .node { --node-fill: var(--surface); --node-line: var(--line); fill: var(--node-fill); stroke: var(--node-line); }
+    .firewall { --node-line: var(--accent); }
+    @media (prefers-color-scheme: light) {
+      .node { --pulse-fill: #dbf0e7; --pulse-line: #0b664b; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      
+      .cursor { animation: cursor 1s step-end infinite; }
+      .signal { animation: signal 5s linear 440ms infinite; }
+      .node { animation: node 5s ease-out 320ms infinite; }
+      .router { animation-delay: 900ms; }
+      .firewall { animation-delay: 1480ms; }
+      .wan { animation-delay: 2060ms; }
+    }
+    @keyframes cursor { 50% { opacity: 0; } }
+    @keyframes signal {
+      0% { transform: translateX(0); opacity: 0; }
+      4%, 31% { opacity: 1; }
+      35%, 100% { transform: translateX(234px); opacity: 0; }
+    }
+    @keyframes node {
+      3% { fill: var(--pulse-fill, #204437); stroke: var(--pulse-line, #87f4ba); filter: drop-shadow(0 0 5px #87f4ba70); }
+      12%, 100% { fill: var(--node-fill); stroke: var(--node-line); filter: none; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="459" height="586" rx="11"/>
+  <text class="meta" x="28" y="39">$ whoami</text>
+  <rect class="cursor" x="94" y="28" width="5" height="13" rx="1"/>
+  <text class="hero-title" x="28" y="90">Ahmet Faruk Tekeli</text>
+  <text class="hero-role" x="28" y="121">Computer Engineer · Network &amp; Security</text>
+  <g transform="translate(-406 20)">
+    <path d="M520 141h234" stroke="#70978a"/>
+    <path class="signal" d="M501 141h19" stroke="#87f4ba" stroke-width="3" stroke-linecap="round"/>
+    <g class="labels" text-anchor="middle" font-size="15" fill="#c0d5cc">
+      <rect class="node" x="499" y="120" width="42" height="42" rx="8"/>
+      <rect class="node router" x="577" y="120" width="42" height="42" rx="8"/>
+      <rect class="node firewall" x="655" y="120" width="42" height="42" rx="8"/>
+      <rect class="node wan" x="733" y="120" width="42" height="42" rx="8"/>
+      <g class="devices" fill="none" stroke="#c0d5cc" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M514 132h12v5h-12zm6 5v5m-8 4v-4h16v4m-19 0h6v4h-6zm16 0h6v4h-6z"/>
+        <path d="M590 139h16a3 3 0 0 1 3 3v5h-22v-5a3 3 0 0 1 3-3zm0 4h1m4 0h1m-5-9a10 10 0 0 1 14 0m-11 2a6 6 0 0 1 8 0"/>
+        <path class="firewall-icon" stroke="#87f4ba" d="M676 131c3 3 6 4 9 4v6c0 5-4 8-9 10-5-2-9-5-9-10v-6c3 0 6-1 9-4zm-4 10 3 3 5-6"/>
+        <path d="M748 148h13a4 4 0 0 0 0-8h-2a7 7 0 0 0-13-1 5 5 0 0 0 2 9z"/>
+      </g>
+      <text x="520" y="184">Switch</text><text x="598" y="184">Router</text>
+      <text class="accent" x="676" y="184" fill="#87f4ba">Firewall</text><text x="754" y="184">WAN</text>
+    </g>
+  </g>
+
+  <path class="rule" d="M28 222h404"/>
+  <text class="section-title" x="28" y="253">Selected work</text>
+  <path class="rule" d="M28 415h404"/>
+  <text class="category" x="28" y="286">NETWORK SECURITY / SUNEXPRESS</text>
+  <text class="lead" x="28" y="316">LTE migration to FortiGate</text>
+  <text class="body" x="28" y="342">Moved routing, NAT/PAT, ACLs and VPN</text>
+  <text class="body" x="28" y="367">configuration from Cisco LTE to FortiGate.</text>
+  <text class="body" x="28" y="392">Verified IPsec recovery and traffic flow.</text>
+  <text class="category" x="28" y="441">SYSTEMS ENGINEERING / PERSONAL PROJECT</text>
+  <text class="lead" x="28" y="471">Private deployment access</text>
+  <text class="body" x="28" y="497">Moved SSH and deployments to Tailscale.</text>
+  <text class="body" x="28" y="522">Confirmed public SSH was closed and</text>
+  <text class="body" x="28" y="547">deployments and service checks still passed.</text>
+</svg>
