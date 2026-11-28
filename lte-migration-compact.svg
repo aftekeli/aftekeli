@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="231" viewBox="0 0 340 171">
+  <title>LTE migration to FortiGate</title>
+  <style>
+    svg { --surface: #14201e; --line: #3d504a; --primary: #f2f7f4; --text: #c2d0c9; --accent: #8edab6; }
+    @media (prefers-color-scheme: light) {
+      svg { --surface: #f4f8f6; --line: #a9bfb5; --primary: #172f28; --text: #38584c; --accent: #0b664b; }
+    }
+    .surface { fill: var(--surface); stroke: var(--line); }
+    .rule { stroke: var(--line); }
+    .lead { fill: var(--primary); font: 700 24px system-ui, sans-serif; letter-spacing: -.55px; }
+    .body { fill: var(--text); font: 14px system-ui, sans-serif; }
+    .meta, .cta { fill: var(--accent); font: 600 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="339" height="158" rx="9"/>
+  <text class="meta" x="17" y="27">NETWORK SECURITY / SUNEXPRESS</text>
+  <text class="lead" x="17" y="54">LTE migration to FortiGate</text>
+  <text class="body" x="17" y="75">Migrated routing, NAT/PAT, ACLs and VPN</text>
+  <text class="body" x="17" y="93">configuration. Verified IPsec tunnel recovery</text>
+  <text class="body" x="17" y="111">and traffic flow after cutover.</text>
+  <path class="rule" d="M17 127h306"/>
+  <text class="cta" x="17" y="146">Read the experience</text>
+  <path d="M308 141h13m-5-5 5 5-5 5" fill="none" stroke="var(--accent)" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
